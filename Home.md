@@ -1,2 +1,2 @@
-* [Installation]
-* [Operation]
+* [Installation](Installation)
+* [Operation](Operation)
