@@ -1,3 +1,4 @@
+* [Supported formats](Supported-formats)
 * [Installation](Installation)
 * [Operation](Operation)
 * [Bug reports](Bug-reports)
