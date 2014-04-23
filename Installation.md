@@ -9,11 +9,29 @@ impact performance.
 * sndfile
 * itpp (IT++) >= v4.3
 
-### Example building instructions on Ubuntu:
+### Dependency installation on OSX:
 
 ````
-sudo apt-get update
-sudo apt-get install git make cmake # Update packages
+brew install git cmake libsndfile itpp
+brew install --HEAD mbelib
+````
+
+### Dependency installation on Ubuntu 12.04:
+````
+sudo apt-get install git make cmake
+sudo apt-get install libsndfile1-dev fftw3-dev liblapack-dev
+
+wget -O itpp-latest.tar.bz2 http://sourceforge.net/projects/itpp/files/latest/download?source=files
+tar xjf ittp-latest.tar.bz2
+mkdir build && cd build
+cmake ..
+make -j
+sudo make install
+````
+
+### Example building instructions:
+
+````
 git clone <URL of git repository>   # Something like: git@github.com:USERNAME/dsd.git
 cd dsd                              # Move into source folder
 mkdir build                         # Create build directory
