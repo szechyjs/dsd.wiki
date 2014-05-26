@@ -279,7 +279,7 @@ QPSK mode it indicates noise on the input signal.
 ````
 -i <device/file> Audio input device/file (default is /dev/audio)
 -o <device>      Audio output device (default is /dev/audio)
--d <dir>         Create mbe data files, use this directory
+-d <dir>         Create mbe data files, use this directory, trailing slash required
 -r <files>       Read/Play saved mbe data from file(s)
 -g <num>         Audio output gain (default = 0 = auto)
 -n               Do not send synthesized speech to audio output device
