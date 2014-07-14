@@ -284,6 +284,7 @@ QPSK mode it indicates noise on the input signal.
 -g <num>         Audio output gain (default = 0 = auto)
 -n               Do not send synthesized speech to audio output device
 -w <file>        Output synthesized speech to a .wav file
+-a               Display port audio devices
 ````
 
 The audio in device can be a sound card OR a .wav file if the file
