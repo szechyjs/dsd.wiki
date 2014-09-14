@@ -277,7 +277,7 @@ QPSK mode it indicates noise on the input signal.
 ### Input/Output Options
 
 ````
--i <device/file> Audio input device/file (default is /dev/audio)
+-i <device/file> Audio input device/file (default is /dev/audio, - for piped stdin)
 -o <device>      Audio output device (default is /dev/audio)
 -d <dir>         Create mbe data files, use this directory, trailing slash required
 -r <files>       Read/Play saved mbe data from file(s)
@@ -287,9 +287,14 @@ QPSK mode it indicates noise on the input signal.
 -a               Display port audio devices
 ````
 
-The audio in device can be a sound card OR a .wav file if the file
-is in the exact format 48k/16bits/mono/pcm.  Audio in should be an
-unfilterd discriminator tap signal.
+The audio in device can be a sound card OR a .wav file OR a pipe 
+if the file or piped data is in the exact format 48k/16bits/mono/pcm.
+Audio in should be an unfilterd discriminator tap signal, or can be
+piped directly from the network output of (e.g.) gqrx with:
+
+````
+socat udp-listen:7355 - | dsd -i - -o pa:2
+````
 
 The audio out device should be a sound card (use the `-w` options to
 output to a .wav file).
