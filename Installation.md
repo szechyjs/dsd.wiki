@@ -22,7 +22,7 @@ sudo apt-get install git make cmake
 sudo apt-get install libsndfile1-dev fftw3-dev liblapack-dev
 
 wget -O itpp-latest.tar.bz2 http://sourceforge.net/projects/itpp/files/latest/download?source=files
-tar xjf ittp-latest.tar.bz2
+tar xjf itpp-latest.tar.bz2
 mkdir build && cd build
 cmake ..
 make -j
