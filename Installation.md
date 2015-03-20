@@ -8,29 +8,40 @@ impact performance.
 * mbelib
 * sndfile
 * itpp (IT++) >= v4.3
+* portaudio (optional, improves audio support)
 
 ### Dependency installation on OSX:
-
 ````
-brew install git cmake libsndfile itpp
+brew install git cmake libsndfile itpp portaudio
 brew install --HEAD mbelib
 ````
 
 ### Dependency installation on Ubuntu 12.04:
 ````
 sudo apt-get install git make cmake
-sudo apt-get install libsndfile1-dev fftw3-dev liblapack-dev
+sudo apt-get install libsndfile1-dev fftw3-dev liblapack-dev portaudio19-dev
+Install IT++ from source (instructions below)
+````
 
+### Dependency installation on Fedora 20:
+````
+sudo yum install gcc-c++ cmake git
+sudo yum install libsndfile-devel fftw-devel lapack-devel portaudio-devel
+Install IT++ from source (instructions below)
+````
+
+### IT++ install instructions:
+````
 wget -O itpp-latest.tar.bz2 http://sourceforge.net/projects/itpp/files/latest/download?source=files
 tar xjf itpp-latest.tar.bz2
+cd itpp-*
 mkdir build && cd build
 cmake ..
 make -j
 sudo make install
 ````
 
-### Example building instructions:
-
+### DSD building instructions:
 ````
 git clone <URL of git repository>   # Something like: git@github.com:USERNAME/dsd.git
 cd dsd                              # Move into source folder
