@@ -21,6 +21,7 @@ brew install --HEAD mbelib
 sudo apt-get install git make cmake
 sudo apt-get install libsndfile1-dev fftw3-dev liblapack-dev portaudio19-dev
 Install IT++ from source (instructions below)
+Install mbelib from source
 ````
 
 ### Dependency installation on Fedora 20:
@@ -28,6 +29,7 @@ Install IT++ from source (instructions below)
 sudo yum install gcc-c++ cmake git
 sudo yum install libsndfile-devel fftw-devel lapack-devel portaudio-devel
 Install IT++ from source (instructions below)
+Install mbelib from source
 ````
 
 ### IT++ install instructions:
@@ -40,6 +42,9 @@ cmake ..
 make -j
 sudo make install
 ````
+
+### mbelib install instructions:
+[mbelib README](https://github.com/szechyjs/mbelib/blob/master/README.md)
 
 ### DSD building instructions:
 ````
