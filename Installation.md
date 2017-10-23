@@ -39,7 +39,7 @@ tar xjf itpp-latest.tar.bz2
 cd itpp-*
 mkdir build && cd build
 cmake ..
-make -j
+make -j`nproc`
 sudo make install
 ````
 
