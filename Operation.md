@@ -299,6 +299,11 @@ socat udp-listen:7355 - | dsd -i - -o pa:2
 The audio out device should be a sound card (use the `-w` options to
 output to a .wav file).
 
+Note: On modern linux distributions `/dev/audio` no longer exists, it is
+advised to use PortAudio instead. Query your available devices with the
+`-a` option. Then use the device number with the `pa:` prefix when
+specifying input/output devices, i.e. `dsd -i pa:1 -o pa:2`.
+
 If the audio in device is the same as the audio out device, the
 synthesized speech has to be upsampled to the 48k sample rate required
 for input.  A fast upsample function is provided but still leaves some
