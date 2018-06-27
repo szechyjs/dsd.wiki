@@ -24,6 +24,13 @@ Install IT++ from source (instructions below)
 Install mbelib from source
 ````
 
+### Dependency installation on Ubuntu 14.04 and newer:
+````
+sudo apt-get install git make cmake
+sudo apt-get install libitpp-dev libsndfile1-dev fftw3-dev liblapack-dev portaudio19-dev 
+Install mbelib from source
+````
+
 ### Dependency installation on Fedora 20:
 ````
 sudo yum install gcc-c++ cmake git
