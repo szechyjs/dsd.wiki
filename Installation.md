@@ -27,7 +27,7 @@ Install mbelib from source
 ### Dependency installation on Ubuntu 14.04 and newer:
 ````
 sudo apt-get install git make cmake
-sudo apt-get install libitpp-dev libsndfile1-dev libfftw3-dev liblapack-dev portaudio19-dev 
+sudo apt-get install libitpp-dev libsndfile1-dev portaudio19-dev 
 Install mbelib from source
 ````
 
