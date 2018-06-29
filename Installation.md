@@ -1,3 +1,13 @@
+## From Ubuntu PPA
+Install prebuilt packages from the [PPA](https://launchpad.net/~szechyjs/+archive/ubuntu/dsd) on Ubuntu 18.04.
+
+```
+sudo add-apt-repository ppa:szechyjs/dsd
+sudo apt-get update
+sudo apt-get install dsd
+```
+
+## From Source
 DSD should easily compile on any Linux or *BSD system with gcc.
 There are some debugging/development options in `config.h` that
 normal users will want to leave disabled as they can severely
